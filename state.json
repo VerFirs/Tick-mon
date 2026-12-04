@@ -1,25 +1,21 @@
 {
+  "https://quicktickets.ru/orel-teatr-turgeneva/e128": {
+    "checked": "2026-12-04T01:33:56",
+    "title": "ВЕДЬМА — Орловский государственный академический театр им. И. С. Тургенева",
+    "sessions": {}
+  },
   "https://quicktickets.ru/orel-teatr-russkij-stil-bahtina/e67": {
+    "checked": "2026-12-04T01:34:02",
     "title": "Купить билеты на Спектакль \"...Забыть Герострата!\" — Орловский драматический театр «Русский стиль» им. М. М. Бахтина, Орёл",
     "sessions": {
       "/orel-teatr-russkij-stil-bahtina/s1672": {
         "sold": true,
         "label": "31 января 2027 (вс) 18:00"
       }
-    },
-    "checked": "2026-12-03T23:20:04"
-  },
-  "https://quicktickets.ru/orel-teatr-svobodnoe-prostranstvo/e387": {
-    "title": "Тартюф — Орловский государственный театр «Свободное пространство»",
-    "sessions": {},
-    "checked": "2026-12-03T23:20:02"
-  },
-  "https://quicktickets.ru/orel-teatr-turgeneva/e128": {
-    "title": "ВЕДЬМА — Орловский государственный академический театр им. И. С. Тургенева",
-    "sessions": {},
-    "checked": "2026-12-03T23:20:00"
+    }
   },
   "https://quicktickets.ru/orel-teatr-turgeneva/e141": {
+    "checked": "2026-12-04T01:33:58",
     "title": "Купить билеты на «МАСТЕР И МАРГАРИТА» — Орловский государственный академический театр им. И. С. Тургенева, Орёл",
     "sessions": {
       "/orel-teatr-turgeneva/s1492": {
@@ -30,29 +26,33 @@
         "sold": false,
         "label": "16 января 2027 (сб) 18:00"
       }
-    },
-    "checked": "2026-12-03T23:20:01"
+    }
   },
   "https://quicktickets.ru/orel-teatr-kukol/e140": {
+    "checked": "2026-12-04T01:34:00",
     "title": "Купить билеты на «Серебряное копытце» — Орловский театр кукол, Орёл",
     "sessions": {
-      "/orel-teatr-kukol/s1398": {
-        "sold": false,
-        "label": "23 декабря (ср) 12:30"
-      },
-      "/orel-teatr-kukol/s1463": {
-        "sold": false,
-        "label": "24 декабря (чт) 15:00"
-      },
       "/orel-teatr-kukol/s1402": {
         "sold": true,
         "label": "26 декабря (сб) 10:00"
       },
+      "/orel-teatr-kukol/s1398": {
+        "sold": false,
+        "label": "23 декабря (ср) 12:30"
+      },
       "/orel-teatr-kukol/s1405": {
         "sold": false,
         "label": "27 декабря (вс) 10:00"
+      },
+      "/orel-teatr-kukol/s1463": {
+        "sold": false,
+        "label": "24 декабря (чт) 15:00"
       }
-    },
-    "checked": "2026-12-03T23:20:03"
+    }
+  },
+  "https://quicktickets.ru/orel-teatr-svobodnoe-prostranstvo/e387": {
+    "checked": "2026-12-04T01:33:59",
+    "title": "Тартюф — Орловский государственный театр «Свободное пространство»",
+    "sessions": {}
   }
 }
