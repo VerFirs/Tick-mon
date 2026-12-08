@@ -1,33 +1,30 @@
 {
-  "https://quicktickets.ru/orel-teatr-kukol/e140": {
-    "title": "Купить билеты на «Серебряное копытце» — Орловский театр кукол, Орёл",
+  "https://quicktickets.ru/orel-teatr-turgeneva/e141": {
+    "checked": "2026-12-08T15:47:37",
     "sessions": {
-      "/orel-teatr-kukol/s1398": {
-        "label": "23 декабря (ср) 12:30",
+      "/orel-teatr-turgeneva/s1492": {
+        "label": "12 декабря (сб) 18:00",
         "sold": false
       },
-      "/orel-teatr-kukol/s1402": {
-        "label": "26 декабря (сб) 10:00",
-        "sold": false
-      },
-      "/orel-teatr-kukol/s1405": {
-        "label": "27 декабря (вс) 10:00",
-        "sold": false
-      },
-      "/orel-teatr-kukol/s1463": {
-        "label": "24 декабря (чт) 15:00",
+      "/orel-teatr-turgeneva/s1545": {
+        "label": "16 января 2027 (сб) 18:00",
         "sold": false
       }
     },
-    "checked": "2026-12-08T14:46:26"
+    "title": "Купить билеты на «МАСТЕР И МАРГАРИТА» — Орловский государственный академический театр им. И. С. Тургенева, Орёл"
   },
-  "https://quicktickets.ru/orel-teatr-svobodnoe-prostranstvo/e387": {
-    "title": "Тартюф — Орловский государственный театр «Свободное пространство»",
-    "sessions": {},
-    "checked": "2026-12-08T14:46:25"
+  "https://quicktickets.ru/orel-teatr-russkij-stil-bahtina/e67": {
+    "checked": "2026-12-08T15:47:40",
+    "sessions": {
+      "/orel-teatr-russkij-stil-bahtina/s1672": {
+        "label": "31 января 2027 (вс) 18:00",
+        "sold": true
+      }
+    },
+    "title": "Купить билеты на Спектакль \"...Забыть Герострата!\" — Орловский драматический театр «Русский стиль» им. М. М. Бахтина, Орёл"
   },
   "https://quicktickets.ru/orel-teatr-turgeneva/e128": {
-    "title": "Купить билеты на «ВЕДЬМА» — Орловский государственный академический театр им. И. С. Тургенева, Орёл",
+    "checked": "2026-12-08T15:47:36",
     "sessions": {
       "/orel-teatr-turgeneva/s1554": {
         "label": "14 января 2027 (чт) 19:00",
@@ -38,30 +35,33 @@
         "sold": true
       }
     },
-    "checked": "2026-12-08T14:46:23"
+    "title": "Купить билеты на «ВЕДЬМА» — Орловский государственный академический театр им. И. С. Тургенева, Орёл"
   },
-  "https://quicktickets.ru/orel-teatr-turgeneva/e141": {
-    "title": "Купить билеты на «МАСТЕР И МАРГАРИТА» — Орловский государственный академический театр им. И. С. Тургенева, Орёл",
+  "https://quicktickets.ru/orel-teatr-svobodnoe-prostranstvo/e387": {
+    "checked": "2026-12-08T15:47:38",
+    "sessions": {},
+    "title": "Тартюф — Орловский государственный театр «Свободное пространство»"
+  },
+  "https://quicktickets.ru/orel-teatr-kukol/e140": {
+    "checked": "2026-12-08T15:47:39",
     "sessions": {
-      "/orel-teatr-turgeneva/s1545": {
-        "label": "16 января 2027 (сб) 18:00",
+      "/orel-teatr-kukol/s1402": {
+        "label": "26 декабря (сб) 10:00",
         "sold": false
       },
-      "/orel-teatr-turgeneva/s1492": {
-        "label": "12 декабря (сб) 18:00",
+      "/orel-teatr-kukol/s1405": {
+        "label": "27 декабря (вс) 10:00",
+        "sold": false
+      },
+      "/orel-teatr-kukol/s1398": {
+        "label": "23 декабря (ср) 12:30",
+        "sold": false
+      },
+      "/orel-teatr-kukol/s1463": {
+        "label": "24 декабря (чт) 15:00",
         "sold": false
       }
     },
-    "checked": "2026-12-08T14:46:24"
-  },
-  "https://quicktickets.ru/orel-teatr-russkij-stil-bahtina/e67": {
-    "title": "Купить билеты на Спектакль \"...Забыть Герострата!\" — Орловский драматический театр «Русский стиль» им. М. М. Бахтина, Орёл",
-    "sessions": {
-      "/orel-teatr-russkij-stil-bahtina/s1672": {
-        "label": "31 января 2027 (вс) 18:00",
-        "sold": true
-      }
-    },
-    "checked": "2026-12-08T14:46:27"
+    "title": "Купить билеты на «Серебряное копытце» — Орловский театр кукол, Орёл"
   }
 }
